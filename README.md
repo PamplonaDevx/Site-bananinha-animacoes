@@ -124,8 +124,8 @@ Este projeto foi desenvolvido durante meus estudos em Análise e Desenvolvimento
 
 ## 👤 Autor
 
-Desenvolvido por **[seu nome]**
-📎 LinkedIn: [adicione o link aqui]
+Desenvolvido por **[Bernardo Pamplona]**
+📎 LinkedIn: [www.linkedin.com/in/pamplonadev]
 💻 GitHub: [@PamplonaDevx](https://github.com/PamplonaDevx)
 
 ---
