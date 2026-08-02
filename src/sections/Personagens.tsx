@@ -2,14 +2,14 @@ import { motion } from 'framer-motion'
 
 // Troque os imports pelos arquivos reais das suas fotos
 import timaoPumba from '../assets/Personagens/Timao-pumba.png'
-import sonic from '../assets/personagens/Sonic.png'
-import patrulha from '../assets/personagens/Patrulha-canina.png'
-import mario from '../assets/personagens/Mario.png'
-import buzz from '../assets/personagens/buzz.png'
-import divertidamente from '../assets/personagens/Divertidamente .png'
-import bita from '../assets/personagens/Bita.png'
-import stitch from '../assets/personagens/Stitch.png'
-import marchaUrso from '../assets/personagens/Marcha-urso.png'
+import sonic from '../assets/Personagens/Sonic.png'
+import patrulha from '../assets/Personagens/Patrulha-canina.png'
+import mario from '../assets/Personagens/Mario.png'
+import buzz from '../assets/Personagens/buzz.png'
+import divertidamente from '../assets/Personagens/Divertidamente .png'
+import bita from '../assets/Personagens/Bita.png'
+import stitch from '../assets/Personagens/Stitch.png'
+import marchaUrso from '../assets/Personagens/Marcha-urso.png'
 
 const themes = [
   { name: 'Timão e Pumba', image: timaoPumba, position: 'center' },
