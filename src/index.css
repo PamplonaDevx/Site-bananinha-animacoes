@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --color-banana: #FFD93D;
+  --color-banana-dark: #F5C518;
+  --color-orange: #FF6B1A;
+  --color-orange-dark: #E55A0F;
+  --color-pink: #FF6B9D;
+  --color-purple: #9B5DE5;
+  --color-cyan: #00BBF9;
+  --color-lime: #8AC926;
+  --color-red: #E63946;
+  --color-navy: #1E293B;
+  --color-cream: #FFF9E6;
+  --color-soft: #FFF3C4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-navy);
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Custom fun scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF3C4;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #FFD93D, #FF6B1A);
+  border-radius: 10px;
+  border: 2px solid #FFF3C4;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #FF6B1A, #E63946);
+}
+
+/* Selection color */
+::selection {
+  background: #FFD93D;
+  color: #1E293B;
+}
+
+/* Fun button base */
+.btn-fun {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  border-radius: 9999px;
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-fun::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  border-radius: inherit;
+  z-index: -1;
+  transition: transform 0.25s ease;
+}
+
+.btn-fun:hover {
+  transform: translateY(-4px) scale(1.03);
+}
+
+.btn-fun:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* 3D-ish card effect */
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+}
+
+.card-3d:hover {
+  transform: translateY(-12px) rotateX(4deg) rotateY(-2deg);
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(5deg); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(-5deg); }
+}
+
+@keyframes bounce-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(6deg); }
+  75% { transform: rotate(-6deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 217, 61, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(255, 107, 26, 0.6); }
+}
+
+@keyframes confetti-fall {
+  0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 3.5s ease-in-out infinite;
+}
+
+.animate-bounce-soft {
+  animation: bounce-soft 2s ease-in-out infinite;
+}
+
+.animate-wiggle {
+  animation: wiggle 1.5s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Gradient text helper */
+.text-gradient-fun {
+  background: linear-gradient(135deg, #FF6B1A, #E63946, #9B5DE5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-banana {
+  background: linear-gradient(135deg, #FFD93D, #FF6B1A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Blob shapes */
+.blob {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+/* Ticket-style for packages */
+.ticket-edge {
+  background-image: radial-gradient(circle at 0 50%, transparent 12px, white 12px),
+                    radial-gradient(circle at 100% 50%, transparent 12px, white 12px);
+  background-size: 50% 100%;
+  background-position: left, right;
+  background-repeat: no-repeat;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Melhora toque no mobile */
+@media (max-width: 768px) {
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
